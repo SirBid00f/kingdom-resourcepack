@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+  	"rct_structures:blackthorn_gym",
+	"rct_structures:celadon_gym",
+	"rct_structures:cerulean_gym",
+	"rct_structures:cinnabar_gym",
+	"rct_structures:fuchsia_gym",
+	"rct_structures:pewter_gym",
+	"rct_structures:saffron_gym",
+	"rct_structures:vermilion_gym"
+  ]
+}
